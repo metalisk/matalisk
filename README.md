@@ -1,6 +1,6 @@
-# Metalisk Trading Bot
+# Michael Liskov aka Metalisk
 
-👋 Hi, I’m Metalisk — developer and researcher in crypto trading automation.  
+👋 Hi, I’m Michael — developer and researcher in crypto trading automation.  
 
 I’m focused on **market-making bots, trading algorithms, DeFi on Solana, TON, and Cardano**, as well as the intersection of **finance and AI**.  
 
@@ -8,13 +8,13 @@ I’m focused on **market-making bots, trading algorithms, DeFi on Solana, TON, 
 
 ## 📂 Notable Contributions
 
-I actively contribute to open-source trading bots:
-
-- [ADAMANT Market-making bot](https://github.com/Adamant-im/adamant-tradebot)  
-  Self-hosted market-making bot for crypto projects. Maintains liquidity, spreads, and trading volume across exchanges.
+I contribute to open-source trading bots:
 
 - [Gekko](https://github.com/askmike/gekko)  
   One of the earliest popular open-source crypto trading bots. Strategy backtesting, live trading, and paper trading. Currently public archive.
+
+- [ADAMANT Market-making bot](https://github.com/Adamant-im/adamant-tradebot)  
+  Self-hosted market-making bot for crypto projects. Maintains liquidity, spreads, and trading volume across exchanges.
 
 - [Zenbot](https://github.com/DeviaVir/zenbot)  
   High-frequency, lightweight trading bot supporting multiple exchanges. CLI-based, extensible strategies. Currently public archive.
